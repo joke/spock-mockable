@@ -1,0 +1,13 @@
+name: prek
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  prek:
+    uses: joke/workflows/.github/workflows/prek.yml@v1.2.1
